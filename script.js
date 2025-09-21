@@ -64,6 +64,5 @@ function updatePaletteDisplay(colors) {
     colorDiv.style.backgroundColor = color;
     hexValue.textContent = color;
   });
-}
+} 
 
-// generatePalette();
